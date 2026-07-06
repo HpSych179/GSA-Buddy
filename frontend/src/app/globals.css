@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f9fa;
+  --foreground: #202124;
+  --card: #ffffff;
+  --card-foreground: #202124;
+  --border: #dadce0;
+  --primary: #1a73e8;
+  --primary-foreground: #ffffff;
+  --muted: #5f6368;
+  --muted-foreground: #70757a;
+  --accent: #e8f0fe;
+  --accent-foreground: #1a73e8;
+}
+
+.dark {
+  --background: #0f1013;
+  --foreground: #e8eaed;
+  --card: #1a1c1e;
+  --card-foreground: #e8eaed;
+  --border: #2d3033;
+  --primary: #8ab4f8;
+  --primary-foreground: #202124;
+  --muted: #9aa0a6;
+  --muted-foreground: #bdc1c6;
+  --accent: #2a313d;
+  --accent-foreground: #8ab4f8;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  
+  --color-google-blue: #4285f4;
+  --color-google-red: #ea4335;
+  --color-google-yellow: #fbbc05;
+  --color-google-green: #34a853;
+  
+  --color-google-blue-hover: #1a73e8;
+  --color-google-blue-light: #e8f0fe;
+  --color-google-red-light: #fce8e6;
+  --color-google-yellow-light: #fef7e0;
+  --color-google-green-light: #e6f4ea;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.dark .glass {
+  background: rgba(26, 28, 30, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
